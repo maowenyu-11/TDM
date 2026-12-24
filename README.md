@@ -30,6 +30,20 @@ nohup python -u TDM.py --data yc --timesteps 2000 --lr 0.0001 --beta_sche linear
 ```
 nohup python -u TDM.py --data ks --eval 5 --epoch 30 --timesteps 2000 --lr 0.00005 --beta_sche linear --w 2 --cuda 4 --optimizer adamw --diffuser_type mlp1 --random_seed 100 --linespace 100 >> log/TDM_ks.log 2>&1 &
 ```
+## Notion
+
+The public implementation uses a DDIM-inspired sampling variant that retains iterative denoising to produce recommendation representations. Its noise update and timestep indexing differ from standard DDIM and should have been described explicitly in the paper. These differences alone do not establish that the sampler is ineffective, but their impact on recommendation performance remains unquantified. Here, I clarify the implementation and correct the corresponding description.
+
+
+`A` and `B` denote the cumulative diffusion coefficients at the current and next sampling nodes.
+
+**Standard DDIM:**
+
+`x_next = sqrt(B)*x0_hat + sqrt(1-B-sigma^2)*eps_hat + sigma*z`
+
+**Public implementation:**
+
+`x_next = sqrt(B)*x0_hat + sqrt(1-B)*eps_hat + sqrt(v)*z`
 
 ## Citation
 
