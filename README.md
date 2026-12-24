@@ -10,7 +10,7 @@ The training and generating phases of TDM are as follows.
 
 
 ## Reproduce the results
-
+The dataset is the same with "https://github.com/yangzhengyi98/dreamrec".
 Our experiment settings are specified in the `TDM.yml` file. To create the environment, you can use the following command:
 
 ```
