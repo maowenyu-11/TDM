@@ -1,0 +1,19 @@
+{
+  "item_num": 4838,
+  "seq_size": 10,
+  "split": "original",
+  "splits": {
+    "train": {
+      "rows": 61641,
+      "sha256": "40422747474ec0bf1b4458ba159eaf1d25fce09b1a6b9919983204a5073e9388"
+    },
+    "val": {
+      "rows": 8160,
+      "sha256": "8a14961830c15c3df2d36b32c5dc5c3b8de6c1b8dd5a01874edbd87666db5d7c"
+    },
+    "test": {
+      "rows": 7911,
+      "sha256": "bf6b08cd8394b69662c66e14b76382297a78900414494a38d9c902e79f6ce26c"
+    }
+  }
+}
